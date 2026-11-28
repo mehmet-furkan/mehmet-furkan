@@ -31,7 +31,7 @@ public class MehmetFurkan extends Student {
     private String[] hobbies           = { "Games 🎮", "Travel ✈️", "Cinema 🎬", "Ski ⛷️" };
 
     public String getMotto() {
-        return "I'm trying to do something."; // 🤷‍♂️
+        return "I'm trying to do something.";
     }
 }
 ```
