@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F75C7E&center=true&vCenter=true&width=520&lines=2nd+year+Software+Engineering+student;Learning+OOP+with+Java+and+C%23;Writing+SQL+in+database+labs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F75C7E&center=true&vCenter=true&width=520&lines=2nd+year+Software+Engineering+student;Learning+OOP+with+Java+and+C%23" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ public class MehmetFurkan extends Student {
 ### 🧰 Tools I've Used
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,sqlite,html,css,js,git" alt="Java, SQLite, HTML, CSS, JavaScript, Git" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,git" alt="Java, HTML, CSS, JavaScript, Git" />
 </p>
 
 <p align="center">
