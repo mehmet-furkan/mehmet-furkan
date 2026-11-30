@@ -36,9 +36,6 @@ public class MehmetFurkan extends Student {
 }
 ```
 
-<p align="center">
-  <img src="https://media.giphy.com/media/S6sZaHdqsGYFO/giphy.gif" width="420" alt="Gandalf: You shall not pass!" />
-</p>
 
 ### 🚀 Featured Projects
 
